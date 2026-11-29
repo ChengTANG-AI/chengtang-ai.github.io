@@ -10,7 +10,7 @@ preprint_04:
   month: 11
   doi: https://doi.org/10.48550/arxiv.2511.04144
   url: https://arxiv.org/abs/2511.04144
-  citations: 33
+  citations: 34
   citations_by_year:
     2026: 2
 
@@ -25,7 +25,7 @@ journal_2025_01:
   volume: 272
   pages: 126722
   doi: https://doi.org/10.1016/j.eswa.2025.126722
-  citations: 21
+  citations: 22
   citations_by_year:
     2025: 4
     2026: 5
@@ -168,7 +168,7 @@ conference_2025_04:
   month: 9
   pages: 5011-5026
   doi: https://aclanthology.org/2025.coling-main.335/
-  citations: 9
+  citations: 10
   citations_by_year:
     "2025": 2
     "2026": 7
@@ -251,7 +251,7 @@ conference_2025_11:
   month: 7
   pages: 299-307
   doi: https://doi.org/10.1007/978-3-031-98465-5_38
-  citations: 3
+  citations: 4
   citations_by_year:
     2026: 1
 
