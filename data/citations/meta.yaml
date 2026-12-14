@@ -1,10 +1,10 @@
 source: "Google Scholar"
-updated_at: "2026-12-07 07:47 (JST)"
-total_citations: 1063
+updated_at: "2026-12-14 15:11 (JST)"
+total_citations: 1073
 h_index: 18
-h_index_recent: 17
-i10_index: 25
-i10_index_recent: 25
+h_index_recent: 18
+i10_index: 26
+i10_index_recent: 26
 annual_citations:
   "2019": 13
   "2020": 21
@@ -13,4 +13,4 @@ annual_citations:
   "2023": 110
   "2024": 148
   "2025": 256
-  "2026": 362
+  "2026": 371
